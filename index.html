@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">Deva.</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / About Section -->
+        <section id="about" class="section about">
+            <div class="container about__container">
+                <div class="about__content">
+                    <h1 class="about__title">Hi, I'm <span class="highlight">Deva Dharshika</span></h1>
+                    <p class="about__subtitle">Front-End Developer</p>
+                    <p class="about__description">
+                        I build accessible, responsive, and pixel-perfect web applications. 
+                        Passionate about creating seamless user experiences with modern web technologies.
+                    </p>
+                    <a href="#contact" class="btn btn--primary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section__title">Technical Skills</h2>
+                <div class="skills__grid">
+                    <!-- Static Skills -->
+                    <div class="skill-card">HTML5</div>
+                    <div class="skill-card">CSS3</div>
+                    <div class="skill-card">JavaScript (ES6+)</div>
+                    <div class="skill-card">Responsive Design</div>
+                    <div class="skill-card">Git & GitHub</div>
+                </div>
+
+                <!-- Interactive Skills Tracker -->
+                <div class="skills-tracker">
+                    <h3 class="skills-tracker__title">My Learning Tracker</h3>
+                    <form id="skill-form" class="skill-form">
+                        <input type="text" id="skill-input" class="skill-input" placeholder="Add a new skill (e.g., React)" aria-label="New Skill">
+                        <button type="submit" class="btn btn--small">Add</button>
+                    </form>
+                    <ul id="skill-list" class="skill-list">
+                        <!-- Dynamic skills will appear here -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2 class="section__title">Featured Projects</h2>
+                <div class="projects__grid">
+                    <article class="project-card">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Portfolio Website</h3>
+                            <p class="project-card__description">A responsive personal portfolio built with HTML, CSS, and Vanilla JS.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JS</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">E-commerce Dashboard</h3>
+                            <p class="project-card__description">Admin dashboard interface with data visualization and responsive tables.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS Grid</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Task Manager</h3>
+                            <p class="project-card__description">To-do list application with local storage and drag-and-drop functionality.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">DOM API</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section__title">Contact Me</h2>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-input form-textarea" rows="5" required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary">Send Message</button>
+                    <p class="form-status" id="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>&copy; 2026 Deva Dharshika. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
